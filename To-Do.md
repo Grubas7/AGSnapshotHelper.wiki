@@ -1,6 +1,16 @@
 # Single device definition
 
 ## Acceptance criteria:
+- Device definition object must allow to set device UI specific properties
+-- size
+-- safeAreaInsets
+-- layoutMargins
+-- horizontalSizeClass
+-- verticalSizeClass
+-- preferredContentSizeCategory
+-- layoutDirection
+-- directionalLayoutMargins
+-- ?
 - Single device must be accessible for Swift and Objective-C
 - New device definition can be created at any time outside library (no needs to update library in case of new device release)
 
