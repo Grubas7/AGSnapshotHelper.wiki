@@ -1,7 +1,3 @@
-Tasks:
-- [Single device definition](https://github.com/Grubas7/AGSnapshotHelper/wiki/To-Do#single-device-definition)
-- [List of iOS devices](https://github.com/Grubas7/AGSnapshotHelper/wiki/To-Do#list-of-ios-devices)
-
 # Single device definition
 
 ## Acceptance criteria:
