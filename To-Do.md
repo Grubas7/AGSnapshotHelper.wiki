@@ -2,15 +2,15 @@
 
 ## Acceptance criteria:
 - Device definition object must allow to set device UI specific properties
--- size
--- safeAreaInsets
--- layoutMargins
--- horizontalSizeClass
--- verticalSizeClass
--- preferredContentSizeCategory
--- layoutDirection
--- directionalLayoutMargins
--- ?
+*  size
+* safeAreaInsets
+* layoutMargins
+* horizontalSizeClass
+* verticalSizeClass
+* preferredContentSizeCategory
+* layoutDirection
+* directionalLayoutMargins
+* ?
 - Single device must be accessible for Swift and Objective-C
 - New device definition can be created at any time outside library (no needs to update library in case of new device release)
 
@@ -29,14 +29,14 @@ class Phone_4Inches: NSObject, DeviceViewMockable {
 # List of iOS devices
 - Is accessible for Swift and Objective-C
 - List must contain all possible variants
--- iPhone 3.5": portrait / landscape
--- iPhone 4": portrait / landscape
--- iPhone 4.7": portrait / landscape
--- iPhone 5.5": portrait / landscape
--- iPhone 5.8": portrait / landscape right / landscape left
--- iPad: portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
--- iPad Pro 10.5": portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
--- iPad Pro 12.9": portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
+* iPhone 3.5": portrait / landscape
+* iPhone 4": portrait / landscape
+* iPhone 4.7": portrait / landscape
+* iPhone 5.5": portrait / landscape
+* iPhone 5.8": portrait / landscape right / landscape left
+* iPad: portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
+* iPad Pro 10.5": portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
+* iPad Pro 12.9": portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
 
 ## Proposal:
 
