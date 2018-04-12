@@ -1,9 +1,7 @@
-# To do
-
-## Single device definition
+# Single device definition
 - Single device must be accessible for Swift and Objective-C
 
-### Proposal:
+## Proposal:
 
 Use NSObject subclass with `DeviceViewMockable` protocol conformance
 ```swift
@@ -15,10 +13,10 @@ class Phone_4Inches: NSObject, DeviceViewMockable {
 }
 ```
 
-## List of iOS devices
+# List of iOS devices
 - must contain all possible variants (e.g.: iPad Pro 10.5", landscape, smaller windows of split view / iPhone X, landscape)
 
-### Proposal:
+## Proposal:
 
 ```swift
 ?
