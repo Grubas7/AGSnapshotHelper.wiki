@@ -1,5 +1,8 @@
 # Single device definition
+
+## Acceptance criteria:
 - Single device must be accessible for Swift and Objective-C
+- New device definition can be created at any time outside library (no needs to update library in case of new device release)
 
 ## Proposal:
 
@@ -14,7 +17,16 @@ class Phone_4Inches: NSObject, DeviceViewMockable {
 ```
 
 # List of iOS devices
-- must contain all possible variants (e.g.: iPad Pro 10.5", landscape, smaller windows of split view / iPhone X, landscape)
+- Is accessible for Swift and Objective-C
+- List must contain all possible variants
+-- iPhone 3.5": portrait / landscape
+-- iPhone 4": portrait / landscape
+-- iPhone 4.7": portrait / landscape
+-- iPhone 5.5": portrait / landscape
+-- iPhone 5.8": portrait / landscape right / landscape left
+-- iPad: portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
+-- iPad Pro 10.5": portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
+-- iPad Pro 12.9": portrait / landscape / portrait split view / landscape split view large / landscape split view small / landscape split view half
 
 ## Proposal:
 
