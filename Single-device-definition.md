@@ -1,6 +1,4 @@
-# Single device definition
-
-## Acceptance criteria:
+# Acceptance criteria:
 1. Device definition object must allow to set device UI specific properties
 -  size
 - safeAreaInsets
@@ -14,7 +12,7 @@
 2. Single device must be accessible for Swift and Objective-C
 3. New device definition can be created at any time outside library (no needs to update library in case of new device release)
 
-## Proposal:
+# Proposal:
 
 Use NSObject subclass with `DeviceViewMockable` protocol conformance
 ```swift
